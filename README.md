@@ -1,4 +1,4 @@
-# Winding Machine Zero Scrap Research
+# Winding Machine Zero Scrap Documentation
 
 ## Overview
 
